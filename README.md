@@ -84,6 +84,8 @@ Publish the website in the given URL.
 
 ### Interactive Image Gallery
 ![Image gallery](<Screenshot 2025-12-18 165413.png>)
+![Image gallery](<Screenshot 2025-12-18 170449.png>)
+
 
 ## RESULT:
 The program for designing an interactive image gallery using HTML, CSS and JavaScript is executed successfully.
